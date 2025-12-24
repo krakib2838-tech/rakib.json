@@ -1,0 +1,25 @@
+{
+  "show_dialog": true,
+
+  "title": "SERVER MAINTENANCE",
+  "version": "v4.5 • Critical Patch",
+
+  "whats_new": [
+    "Upgrading Game Servers",
+    "Fixing Login Issues",
+    "New UI Added",
+    "Vpn Proxy Removed",
+    "Dialog By NikuMods"
+  ],
+
+  "status_title": "ESTIMATED TIME REMAINING:",
+  "server_status": "SERVER ONLINE",
+
+  "status_online_color": "#00FF7F",
+  "status_maintenance_color": "#FF3B3B",
+
+  "button_text": "Update",
+  "button_link": "https://t.me/YourChannel",
+
+  "force_update": false
+}
